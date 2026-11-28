@@ -10,6 +10,11 @@ authors:
 version: "0.1.0"
 date-released: "2026-11-27"
 license: "MIT"
+doi: "10.5281/zenodo.24634791"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24634790"
+    description: "Concept DOI representing all versions on Zenodo"
 repository-code: "https://github.com/faustinogijon-byte/psychometrics-lakatos-lean4"
 keywords:
   - "Lean 4"

@@ -1,6 +1,11 @@
 # Publicación en Zenodo y Generación de DOI
 
-Este repositorio incluye [`CITATION.cff`](../CITATION.cff) y [`.zenodo.json`](../.zenodo.json) listos para que Zenodo genere automáticamente un **DOI citable** al vincularse con GitHub.
+> **Estado: Activo (DOI emitido el 28 de noviembre de 2026)**
+> - **Registro en Zenodo:** https://zenodo.org/records/24634791
+> - **DOI de versión (`v0.1.0`):** `10.5281/zenodo.24634791` (https://doi.org/10.5281/zenodo.24634791)
+> - **Concept DOI (todas las versiones):** `10.5281/zenodo.24634790` (https://doi.org/10.5281/zenodo.24634790)
+
+Este repositorio incluye [`CITATION.cff`](../CITATION.cff) y [`.zenodo.json`](../.zenodo.json) vinculados con Zenodo mediante GitHub para archivar automáticamente cada *release* y emitir su **DOI citable**.
 
 > **Importante:** Zenodo **únicamente** acuña el DOI para los *releases* publicados **después** de activar el interruptor del repositorio en tu cuenta de Zenodo. Por ello, activa primero el interruptor en Zenodo y crea el *release* `v0.1.0` inmediatamente después.
 

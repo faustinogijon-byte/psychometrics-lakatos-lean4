@@ -1,10 +1,11 @@
 # Proofs — Suite Formal de Psicometría (`PsychometricsProofs`) y Heurística de Lakatos en EMS (`LakatosEMS`)
 
 [![Lean 4 & Verification CI](https://github.com/faustinogijon-byte/psychometrics-lakatos-lean4/actions/workflows/ci.yml/badge.svg)](https://github.com/faustinogijon-byte/psychometrics-lakatos-lean4/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24634790.svg)](https://doi.org/10.5281/zenodo.24634790)
 ![Lean 4.36.0](https://img.shields.io/badge/Lean-v4.36.0-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-> **DOI (Zenodo):** Pendiente de emisión tras activar el repositorio en Zenodo y publicar el release `v0.1.0`. Consulta la guía paso a paso en [`docs/PUBLICACION_ZENODO.md`](docs/PUBLICACION_ZENODO.md).
+> **DOI (Zenodo):** Versión `v0.1.0` archivada en [Zenodo](https://zenodo.org/records/24634791) — DOI de versión: [`10.5281/zenodo.24634791`](https://doi.org/10.5281/zenodo.24634791) · Concept DOI (todas las versiones): [`10.5281/zenodo.24634790`](https://doi.org/10.5281/zenodo.24634790).
 
 Repositorio autocontenido en **Lean 4.36.0 puro** (sin Mathlib, cero `sorry`, cero axiomas propios) compuesto por dos bibliotecas formalmente verificadas y enlazadas con la investigación docente y psicométrica del **Mtro. Faustino Gijón Hernández** (CECyT 20 «Natalia Serdán Alatriste» — IPN / SteamGrade):
 
@@ -81,7 +82,8 @@ Si utilizas estas formalizaciones en Lean 4 o los scripts de verificación en tu
   year         = {2026},
   version      = {0.1.0},
   institution  = {CECyT 20 «Natalia Serdán Alatriste», Instituto Politécnico Nacional (IPN)},
-  url          = {https://github.com/faustinogijon-byte/psychometrics-lakatos-lean4},
+  doi          = {10.5281/zenodo.24634791},
+  url          = {https://doi.org/10.5281/zenodo.24634791},
   license      = {MIT}
 }
 ```
