@@ -1,0 +1,9 @@
+name = "PsychometricsProofs"
+version = "0.1.0"
+defaultTargets = ["PsychometricsProofs", "LakatosEMS"]
+
+[[lean_lib]]
+name = "PsychometricsProofs"
+
+[[lean_lib]]
+name = "LakatosEMS"

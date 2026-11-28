@@ -1,0 +1,21 @@
+# Lean 4 / Lake build artifacts
+.lake/
+*.olean
+*.ilean
+*.c
+*.trace
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/

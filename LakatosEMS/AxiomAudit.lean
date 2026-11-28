@@ -1,0 +1,76 @@
+import LakatosEMS
+
+/-!
+# LakatosEMS.AxiomAudit: Auditoría formal de axiomas de la suite `LakatosEMS`
+
+Verifica mediante `#print axioms` que los 6 ciclos dialécticos lakatosianos dependen
+exclusivamente de `{propext, Classical.choice, Quot.sound}` (o de ningún axioma) y cero `sorryAx`.
+-/
+
+-- Common
+#print axioms LakatosEMS.absF_triangle
+#print axioms LakatosEMS.absF_mul
+#print axioms LakatosEMS.normSq_nonneg
+
+-- Ciclo 1: Álgebra
+#print axioms LakatosEMS.Algebra.cancel_monster_rat
+#print axioms LakatosEMS.Algebra.not_naive_cancellation_rat
+#print axioms LakatosEMS.Algebra.quadratic_monster_rat
+#print axioms LakatosEMS.Algebra.not_naive_quadratic_rat
+#print axioms LakatosEMS.Algebra.mul_right_cancel_of_ne_zero
+#print axioms LakatosEMS.Algebra.completing_the_square
+#print axioms LakatosEMS.Algebra.no_root_of_neg_discriminant
+#print axioms LakatosEMS.Algebra.quadratic_has_root_iff
+
+-- Ciclo 2: Geometría Plana
+#print axioms LakatosEMS.PlaneGeometry.pythagoras_monster_rat
+#print axioms LakatosEMS.PlaneGeometry.not_naive_pythagoras_rat
+#print axioms LakatosEMS.PlaneGeometry.triangle_monster_rat
+#print axioms LakatosEMS.PlaneGeometry.not_naive_triangle_sides_rat
+#print axioms LakatosEMS.PlaneGeometry.normSq_add_eq
+#print axioms LakatosEMS.PlaneGeometry.lagrange_identity
+#print axioms LakatosEMS.PlaneGeometry.cauchy_schwarz_sq
+#print axioms LakatosEMS.PlaneGeometry.pythagoras_iff_orthogonal
+#print axioms LakatosEMS.PlaneGeometry.triangle_ineq_sq
+#print axioms LakatosEMS.PlaneGeometry.metric_triangle_ineq
+
+-- Ciclo 3: Geometría Analítica
+#print axioms LakatosEMS.AnalyticGeometry.parallel_lines_monster_rat
+#print axioms LakatosEMS.AnalyticGeometry.not_naive_line_intersection_rat
+#print axioms LakatosEMS.AnalyticGeometry.vertical_line_not_slope_intercept_rat
+#print axioms LakatosEMS.AnalyticGeometry.cramer_elimination
+#print axioms LakatosEMS.AnalyticGeometry.line_intersection_unique_of_det_ne_zero
+#print axioms LakatosEMS.AnalyticGeometry.slope_ne_implies_det_ne_zero
+#print axioms LakatosEMS.AnalyticGeometry.proj_residual_orthogonal
+#print axioms LakatosEMS.AnalyticGeometry.orthogonal_projection_minimizes_distSq
+
+-- Ciclo 4: Precálculo
+#print axioms LakatosEMS.Precalculus.indeterminate_zero_div_zero_rat
+#print axioms LakatosEMS.Precalculus.not_naive_rational_identity_rat
+#print axioms LakatosEMS.Precalculus.diff_squares_div_of_ne
+#print axioms LakatosEMS.Precalculus.inv_nat_succ_lt_of_archimedean
+#print axioms LakatosEMS.Precalculus.limit_diff_squares_ratio
+#print axioms LakatosEMS.Precalculus.tendsto_inv_nat_zero
+#print axioms LakatosEMS.Precalculus.seq_limit_comp_of_hasLimitAt
+#print axioms LakatosEMS.Precalculus.discrete_rational_limit_archimedean
+
+-- Ciclo 5: Cálculo Diferencial
+#print axioms LakatosEMS.DifferentialCalculus.cubic_monster_discrete_witness_rat
+#print axioms LakatosEMS.DifferentialCalculus.cubic_taylor_shift
+#print axioms LakatosEMS.DifferentialCalculus.cubic_inflection_no_extremum
+#print axioms LakatosEMS.DifferentialCalculus.cubic_monster_not_extremum_rat
+#print axioms LakatosEMS.DifferentialCalculus.not_naive_critical_extremum_rat
+#print axioms LakatosEMS.DifferentialCalculus.quadratic_strict_convex_global_min
+#print axioms LakatosEMS.DifferentialCalculus.cubic_second_deriv_local_min
+#print axioms LakatosEMS.DifferentialCalculus.cubic_second_deriv_local_max
+
+-- Ciclo 6: Cálculo Integral
+#print axioms LakatosEMS.IntegralCalculus.symmetric_integral_monster_rat
+#print axioms LakatosEMS.IntegralCalculus.not_naive_integral_equals_area_rat
+#print axioms LakatosEMS.IntegralCalculus.sumFin_telescope
+#print axioms LakatosEMS.IntegralCalculus.riemannMid_sample_bounds
+#print axioms LakatosEMS.IntegralCalculus.riemannMid_nonneg
+#print axioms LakatosEMS.IntegralCalculus.riemannMid_eq_geomArea_of_nonneg
+#print axioms LakatosEMS.IntegralCalculus.riemannMid_mono
+#print axioms LakatosEMS.IntegralCalculus.riemannMid_id_exact
+#print axioms LakatosEMS.IntegralCalculus.riemannMid_id_symmetric_zero

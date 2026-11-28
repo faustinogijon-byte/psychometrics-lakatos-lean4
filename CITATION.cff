@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "PsychometricsProofs & LakatosEMS: Machine-Verified Lean 4 Foundations for AI-Grader Psychometrics and Lakatosian Mathematics Education"
+message: "If you use these formal proofs or scripts in academic work, please cite this repository."
+type: software
+authors:
+  - family-names: "Gijón Hernández"
+    given-names: "Faustino"
+    affiliation: "CECyT 20 «Natalia Serdán Alatriste», Instituto Politécnico Nacional (IPN), Puebla, México"
+    email: "fgijonh@ipn.mx"
+version: "0.1.0"
+date-released: "2026-11-27"
+license: "MIT"
+repository-code: "https://github.com/faustinogijon-byte/psychometrics-lakatos-lean4"
+keywords:
+  - "Lean 4"
+  - "formal verification"
+  - "psychometrics"
+  - "weighted kappa"
+  - "Spearman-Brown"
+  - "Lakatos"
+  - "mathematics education"
+  - "AI grading"
+  - "human-in-the-loop"
