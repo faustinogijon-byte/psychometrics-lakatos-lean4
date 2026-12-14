@@ -38,5 +38,8 @@ jobs:
       - name: Verify LakatosEMS rational checks & thesis arithmetic
         run: python3 scripts/verify_lakatos_ems.py
 
+      - name: Verify RelationalOrder (Davydov) rational checks
+        run: python3 scripts/verify_relational_order.py
+
       - name: Verify public empirical & Lean witness checks
         run: python3 scripts/verify_empirical.py --public-only

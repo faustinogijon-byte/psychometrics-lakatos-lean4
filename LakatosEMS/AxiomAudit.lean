@@ -3,8 +3,9 @@ import LakatosEMS
 /-!
 # LakatosEMS.AxiomAudit: Auditoría formal de axiomas de la suite `LakatosEMS`
 
-Verifica mediante `#print axioms` que los 6 ciclos dialécticos lakatosianos dependen
-exclusivamente de `{propext, Classical.choice, Quot.sound}` (o de ningún axioma) y cero `sorryAx`.
+Verifica mediante `#print axioms` que los 6 ciclos dialécticos lakatosianos y el módulo
+relacional davydoviano dependen exclusivamente de `{propext, Classical.choice, Quot.sound}`
+(o de ningún axioma) y cero `sorryAx`.
 -/
 
 -- Common
@@ -74,3 +75,24 @@ exclusivamente de `{propext, Classical.choice, Quot.sound}` (o de ningún axioma
 #print axioms LakatosEMS.IntegralCalculus.riemannMid_mono
 #print axioms LakatosEMS.IntegralCalculus.riemannMid_id_exact
 #print axioms LakatosEMS.IntegralCalculus.riemannMid_id_symmetric_zero
+
+-- Módulo relacional (Davýdov): orden, monotonía y monstruos
+#print axioms LakatosEMS.RelationalOrder.rel_gt_trans
+#print axioms LakatosEMS.RelationalOrder.rel_lt_asymm
+#print axioms LakatosEMS.RelationalOrder.rel_add_left_iff
+#print axioms LakatosEMS.RelationalOrder.rel_add_lt_add
+#print axioms LakatosEMS.RelationalOrder.rel_mul_pos_iff
+#print axioms LakatosEMS.RelationalOrder.rel_mul_pos
+#print axioms LakatosEMS.RelationalOrder.rel_mul_neg_iff
+#print axioms LakatosEMS.RelationalOrder.rel_inv_lt_inv_of_pos
+#print axioms LakatosEMS.RelationalOrder.square_lt_square_of_nonneg
+#print axioms LakatosEMS.RelationalOrder.square_lt_square_iff_of_nonneg
+#print axioms LakatosEMS.RelationalOrder.rel_mul_lt_mul_of_nonneg
+#print axioms LakatosEMS.RelationalOrder.square_order_monster_rat
+#print axioms LakatosEMS.RelationalOrder.not_naive_square_preserves_order_rat
+#print axioms LakatosEMS.RelationalOrder.mul_order_monster_rat
+#print axioms LakatosEMS.RelationalOrder.not_naive_mul_preserves_order_rat
+#print axioms LakatosEMS.RelationalOrder.inv_order_monster_rat
+#print axioms LakatosEMS.RelationalOrder.not_naive_inv_preserves_order_rat
+#print axioms LakatosEMS.RelationalOrder.inv_mixed_sign_monster_rat
+#print axioms LakatosEMS.RelationalOrder.not_naive_inv_reverses_all_nonzero_rat

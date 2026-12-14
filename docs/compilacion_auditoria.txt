@@ -1,4 +1,9 @@
 # Bitácora Integral de Compilación, Auditoría y Verificación — Proofs
+
+> **Nota de actualización:** las secciones 1–4 documentan la instantánea `v0.1.0`
+> (2026-11-27). La sección 5 (2026-12-14) documenta el árbol actual `v0.2.0-dev`
+> con el módulo `RelationalOrder` (capa Davýdov).
+
 Fecha: 2026-11-27 16:23:33 -0600
 Lean: Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 Lake: Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
@@ -77,3 +82,55 @@ PASS — Todas las verificaciones empíricas y contrastes numéricos pasaron.
 [Auditoría Cap. 4 Tesis]        PASS — Suma Cuadro 4.2: Cuatri=52.14 (Fig 4.1 Normal=52.13, Mediana=32.0); Sem=59.06 (Fig 4.2 Normal=59.08, Mediana=64.0).
 
 PASS — Los 6 ciclos de LakatosEMS y la auditoría de cifras de la tesis pasaron al 100%.
+
+---
+
+## 5. Actualización 2026-12-14 — `v0.2.0-dev`: módulo `RelationalOrder` (Davýdov)
+
+Fecha: 2026-12-14 09:28:30 -0600
+Lean: Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake: Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+
+### 5.1 lake build
+Build completed successfully (33 jobs).
+
+### 5.2 python3 scripts/audit_lean.py
+[1/3] Escaneo sintáctico limpio: 17 archivos .lean, 0 sorry/admit/axiom/unsafe.
+[2/3] Compilación `lake build` (PsychometricsProofs + LakatosEMS): 0 errores, 0 advertencias.
+[3/3] Auditoría de axiomas: 114/114 teoremas verificados (PsychometricsProofs: 41, LakatosEMS: 73); 0 sorryAx; solo axiomas estándar ['Classical.choice', 'Quot.sound', 'propext'].
+PASS — Auditoría formal completa (17 archivos .lean, 114 teoremas).
+
+### 5.3 python3 scripts/verify_lakatos_ems.py
+[Ciclo 1 · Álgebra]             PASS — Monstruos (1·0=2·0, x²+1≠0) y cuadrática exacta verificados.
+[Ciclo 2 · Geometría Plana]     PASS — Pitágoras ↔ ortogonalidad, Lagrange y monstruos verificados.
+[Ciclo 3 · Geometría Analítica] PASS — Paralelas, Cramer y proyección ortogonal verificados.
+[Ciclo 4 · Precálculo]          PASS — Agujero 0/0 y convergencia arquimediana verificados.
+[Ciclo 5 · Cálculo Diferencial] PASS — Monstruo x³, Taylor exacto y criterio f''>0 verificados.
+[Ciclo 6 · Cálculo Integral]    PASS — Monstruo simétrico, TFC discreto y área verificados.
+[Auditoría Cap. 4 Tesis]        PASS — Suma Cuadro 4.2: Cuatri=52.14 (Fig 4.1 Normal=52.13, Mediana=32.0); Sem=59.06 (Fig 4.2 Normal=59.08, Mediana=64.0).
+
+PASS — Los 6 ciclos de LakatosEMS y la auditoría de cifras de la tesis pasaron al 100%.
+
+### 5.4 python3 scripts/verify_relational_order.py
+[Leyes relacionales] PASS — 3375 ternas, 11025 sumas de desigualdades, 1575 casos c>0, 1575 casos c<0 y 21 pares positivos.
+[Ciclo relacional R1 · cuadrado] PASS — -2 < 1 pero (-2)² = 4 > 1 = 1² (Rat).
+[Ciclo relacional R2 · producto] PASS — -2<1 y -3<2, pero (-2)(-3)=6 > 2=(1)(2) (Rat).
+[Ciclo relacional R3 · recíproco] PASS — 0<1<2 pero 1⁻¹=1 > 1/2=2⁻¹ (Rat).
+[Ciclo relacional R3b · signo mixto] PASS — -1<1 pero 1⁻¹=1 > -1=(-1)⁻¹ (Rat).
+[Teoremas refinados] PASS — 28 casos 0≤a<b, 64 equivalencias para a,b≥0 y 784 productos con 0≤a<b, 0≤c<d.
+
+PASS — El módulo RelationalOrder (capa Davýdov) quedó verificado con aritmética racional exacta.
+
+### 5.5 python3 scripts/verify_empirical.py --public-only
+
+=== BLOQUE 2: Cancelación de escala y contraejemplo de compresión ordinal ===
+  [0,1,2,8] vs [0,2,1,8] con K=11 : 0.974193548 (exacto Lean: 151/155 = 0.974193548)
+  [0,1,2,8] vs [0,2,1,8] con K=9  : 0.974193548 (|K11 - K9| = 1.11e-16)
+  Compresión ordinal (K=4)        : 0.800000000 (exacto Lean: 4/5 = 0.800000000)
+  Caída artificial por compresión : -0.174194
+
+=== TESTIGO FORMAL: Paradoja de la pasada barata (sin CSV) ===
+  Testigo Lean (`σ_T²=5, σ_c²=0, σ_e²=1/5, β=-2.96`): κ_retest(1) = 0.9615 > 0.95, techo κ_val = 0.5330 < 0.80
+
+[Nota] Bloques 1, 3 (CSV) y 4 omitidos (solicitado por `--public-only`): los microdatos del estudio Titan-Core permanecen privados bajo protocolo ético institucional.
+PASS (modo público) — Testigos numéricos exactos de Lean 4 verificados.
