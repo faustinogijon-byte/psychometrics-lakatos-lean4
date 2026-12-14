@@ -13,7 +13,7 @@ operaciones.
 La heurística de Imre Lakatos (*Proofs and Refutations*, 1976) muestra que una conjetura
 ingenua sobrevive hasta que aparece un **monstruo** (contraejemplo), se aísla el **lema
 culpable** (hipótesis oculta) y se formula un **teorema refinado**. Este módulo aplica ese
-esquema a tres intuiciones frecuentes sobre desigualdades:
+esquema a cuatro intuiciones frecuentes sobre desigualdades:
 
 | Conjetura ingenua | Monstruo en `Rat` | Lema culpable | Teorema refinado |
 |---|---|---|---|
@@ -24,7 +24,7 @@ esquema a tres intuiciones frecuentes sobre desigualdades:
 
 ## Leyes relacionales base
 
-Además de los tres ciclos anteriores, se demuestran las leyes de orden que funcionan sin
+Además de los cuatro ciclos anteriores, se demuestran las leyes de orden que funcionan sin
 hipótesis de signo y que constituyen el núcleo del pensamiento relacional:
 
 - `rel_gt_trans`: `A > B → B > C → A > C` — el ejemplo emblemático de Davýdov de una

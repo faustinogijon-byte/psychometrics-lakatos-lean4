@@ -11,11 +11,14 @@ authors:
 version: "0.2.0"
 date-released: "2026-12-14"
 license: "MIT"
-doi: "10.5281/zenodo.24634790"
+doi: "10.5281/zenodo.25206018"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24634790"
     description: "Concept DOI representing all versions on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25206018"
+    description: "Version v0.2.0 snapshot DOI on Zenodo (137 theorems & PTR-EMS micro-oracle)"
   - type: doi
     value: "10.5281/zenodo.24634791"
     description: "Version v0.1.0 snapshot DOI on Zenodo (95 theorems)"

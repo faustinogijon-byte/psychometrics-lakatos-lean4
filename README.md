@@ -5,7 +5,7 @@
 ![Lean 4.36.0](https://img.shields.io/badge/Lean-v4.36.0-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-> **DOI (Zenodo):** Versión `v0.1.0` archivada en [Zenodo](https://zenodo.org/records/24634791) — DOI de versión: [`10.5281/zenodo.24634791`](https://doi.org/10.5281/zenodo.24634791) · Concept DOI (todas las versiones): [`10.5281/zenodo.24634790`](https://doi.org/10.5281/zenodo.24634790).
+> **DOI (Zenodo):** Versión **`v0.2.0`** archivada en [Zenodo](https://zenodo.org/records/25206018) — DOI de versión `v0.2.0`: [`10.5281/zenodo.25206018`](https://zenodo.org/records/25206018) · Concept DOI (todas las versiones): [`10.5281/zenodo.24634790`](https://doi.org/10.5281/zenodo.24634790).
 >
 > **Estado `v0.2.0` (14 dic 2026):** incorpora `RelationalOrder` (**19 teoremas**), `SetsLogic` (**23 teoremas**) y el micro-oráculo abierto `ptr_ems_oracle.py` (**137 teoremas** auditados en total). El Concept DOI ([`10.5281/zenodo.24634790`](https://doi.org/10.5281/zenodo.24634790)) agrupa todas las versiones; la instantánea previa `v0.1.0` (95 teoremas) permanece archivada en [`10.5281/zenodo.24634791`](https://doi.org/10.5281/zenodo.24634791).
 
@@ -93,8 +93,8 @@ Si utilizas estas formalizaciones en Lean 4 o los scripts de verificación en tu
   year         = {2026},
   version      = {0.2.0},
   institution  = {CECyT 20 «Natalia Serdán Alatriste», Instituto Politécnico Nacional (IPN)},
-  doi          = {10.5281/zenodo.24634790},
-  url          = {https://doi.org/10.5281/zenodo.24634790},
+  doi          = {10.5281/zenodo.25206018},
+  url          = {https://doi.org/10.5281/zenodo.25206018},
   license      = {MIT}
 }
 ```
