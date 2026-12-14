@@ -41,5 +41,11 @@ jobs:
       - name: Verify RelationalOrder (Davydov) rational checks
         run: python3 scripts/verify_relational_order.py
 
+      - name: Verify SetsLogic (Kolmogorov / CECyT 20) finite-domain & rational checks
+        run: python3 scripts/verify_sets_logic.py
+
+      - name: Run PTR-EMS micro-oracle & HITL governance unit tests
+        run: python3 scripts/test_ptr_ems_oracle.py
+
       - name: Verify public empirical & Lean witness checks
         run: python3 scripts/verify_empirical.py --public-only

@@ -6,3 +6,4 @@ import LakatosEMS.Precalculus
 import LakatosEMS.DifferentialCalculus
 import LakatosEMS.IntegralCalculus
 import LakatosEMS.RelationalOrder
+import LakatosEMS.SetsLogic

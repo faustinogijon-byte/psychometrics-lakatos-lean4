@@ -3,9 +3,9 @@
 **Autor:** Mtro. Faustino Gijón Hernández — CECyT 20 «Natalia Serdán Alatriste», Instituto Politécnico Nacional (Puebla) / SteamGrade  
 **Obra de partida:** *Estilos de enseñanza y propuesta de intervención basada en la heurística de Lakatos para el aprendizaje de las matemáticas en Educación Media Superior en Oaxaca* (Tesis de Maestría en Educación, Universidad Anáhuac Oaxaca, julio 2025)  
 **Fecha de actualización:** 27 de noviembre de 2026  
-**Suite formal asociada:** [`LakatosEMS`](../LakatosEMS.lean) + [`PsychometricsProofs`](../PsychometricsProofs.lean) (Lean 4.36.0 puro; 95 teoremas en la versión `v0.1.0` y 114 en el árbol de desarrollo actual)
+**Suite formal asociada:** [`LakatosEMS`](../LakatosEMS.lean) + [`PsychometricsProofs`](../PsychometricsProofs.lean) (Lean 4.36.0 puro; 95 teoremas en la versión `v0.1.0` y 137 en el árbol de desarrollo actual)
 
-> **Actualización del 14 de diciembre de 2026 (`v0.2.0-dev`):** se incorporó [`LakatosEMS/RelationalOrder.lean`](../LakatosEMS/RelationalOrder.lean), capa relacional davydoviana con 19 teoremas nuevos (leyes de orden, monotonía, monstruos R1–R3b y teoremas refinados), verificación en `scripts/verify_relational_order.py` y auditoría en `LakatosEMS/AxiomAudit.lean`. Este documento conserva el catálogo de los seis ciclos de la tesis; el módulo relacional es una extensión independiente de la nueva línea Davýdov–Lakatos–Lean 4.
+> **Actualización del 14 de diciembre de 2026 (`v0.2.0`):** se incorporaron [`LakatosEMS/RelationalOrder.lean`](../LakatosEMS/RelationalOrder.lean) (19 teoremas), [`LakatosEMS/SetsLogic.lean`](../LakatosEMS/SetsLogic.lean) (23 teoremas sobre cuantificadores, implicación/recíproca/contrapositiva, De Morgan y conjuntos `PredSet`), sus verificadores en `scripts/` y el micro-oráculo determinista abierto [`scripts/ptr_ems_oracle.py`](../scripts/ptr_ems_oracle.py) (con suite [`scripts/test_ptr_ems_oracle.py`](../scripts/test_ptr_ems_oracle.py)). Este documento conserva el catálogo de los seis ciclos de la tesis; ambos módulos son extensiones independientes de la nueva línea Davýdov–Lakatos–Lean 4.
 
 ---
 
@@ -52,7 +52,7 @@ La gran oportunidad de continuidad consiste en fusionar **tres líneas que hoy t
 
 | Componente | Rol lakatosiano en el aula / investigación | Activo ya existente en tu taller |
 |---|---|---|
-| **1. Árbitro lógico incorruptible** | Verifica si la prueba refinada se deduce sin huecos (`0 sorry`) o si un contraejemplo concreto en `ℚ` refuta la conjetura ingenua. | [`LakatosEMS`](../LakatosEMS.lean) en Lean 4.36.0 puro (6 ciclos, 54 teoremas; + 19 teoremas del módulo relacional `RelationalOrder`). |
+| **1. Árbitro lógico incorruptible** | Verifica si la prueba refinada se deduce sin huecos (`0 sorry`) o si un contraejemplo concreto en `ℚ` refuta la conjetura ingenua. | [`LakatosEMS`](../LakatosEMS.lean) en Lean 4.36.0 puro (6 ciclos, 54 teoremas; + 19 teoremas `RelationalOrder` + 23 teoremas `SetsLogic`) y micro-oráculo [`scripts/ptr_ems_oracle.py`](../scripts/ptr_ems_oracle.py). |
 | **2. Secuenciación curricular** | Dosifica las 4 fases (Apertura, Desarrollo lakatosiano, Cierre, Reflexión) en el calendario oficial IPN 2026–2027 sin desbordar el tiempo de clase. | `Secuencias App` (`secuencias_ipn.surge.sh`) + formatos Plan 27-1 en `Planeaciones/`. |
 | **3. Análisis de pruebas escritas y caza del lema culpable** | Detecta pasos erróneos con el tipo de reactivo **`seleccion_en_texto`** (tocar el paso donde falla una demostración), evalúa **`THOUGHT_EXPERIMENT`** y entrega andamiaje socrático vygotskiano (`andamiaje`, niveles SOLO/Bloom, `tipo_error`) sin revelar la respuesta. | `SteamGrade` / Titan-Core (`Subject.MATHEMATICS`, `Subject.PHILOSOPHY`, `formulas.js` KaTeX, `reactivos-v4.js`, `calificador-ia.js`). |
 | **4. Simulador de aula dialéctica oral** | Conduce diálogos orales/escritos (*Defensa de autoría* + repreguntas `¿Por qué?`, `¿Me das un ejemplo?` / contraejemplo) y evalúa con el **«Consejo Titan»** (3 roles: *riguroso*, *pedagógico*, *auditor de evidencia*) con verificación literal de citas. | `SteamGrade Oral` (`oral/src/prompts.mjs`, `oral/src/consejo.mjs`, desplegado en Cloud Run). |

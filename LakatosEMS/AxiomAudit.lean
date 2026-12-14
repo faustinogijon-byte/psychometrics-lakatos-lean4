@@ -3,9 +3,9 @@ import LakatosEMS
 /-!
 # LakatosEMS.AxiomAudit: Auditoría formal de axiomas de la suite `LakatosEMS`
 
-Verifica mediante `#print axioms` que los 6 ciclos dialécticos lakatosianos y el módulo
-relacional davydoviano dependen exclusivamente de `{propext, Classical.choice, Quot.sound}`
-(o de ningún axioma) y cero `sorryAx`.
+Verifica mediante `#print axioms` que los 6 ciclos dialécticos lakatosianos y las extensiones
+`RelationalOrder` (Davýdov) y `SetsLogic` (Kolmogórov / CECyT 20) dependen exclusivamente de
+`{propext, Classical.choice, Quot.sound}` (o de ningún axioma) y cero `sorryAx`.
 -/
 
 -- Common
@@ -96,3 +96,28 @@ relacional davydoviano dependen exclusivamente de `{propext, Classical.choice, Q
 #print axioms LakatosEMS.RelationalOrder.not_naive_inv_preserves_order_rat
 #print axioms LakatosEMS.RelationalOrder.inv_mixed_sign_monster_rat
 #print axioms LakatosEMS.RelationalOrder.not_naive_inv_reverses_all_nonzero_rat
+
+-- Módulo lógica y conjuntos (Kolmogórov / CECyT 20)
+#print axioms LakatosEMS.SetsLogic.exists_forall_imp_forall_exists
+#print axioms LakatosEMS.SetsLogic.quantifier_swap_monster_bool
+#print axioms LakatosEMS.SetsLogic.not_naive_quantifier_swap
+#print axioms LakatosEMS.SetsLogic.contrapositive_imp
+#print axioms LakatosEMS.SetsLogic.contrapositive_iff
+#print axioms LakatosEMS.SetsLogic.biconditional_iff_imp_and_converse
+#print axioms LakatosEMS.SetsLogic.converse_monster_prop
+#print axioms LakatosEMS.SetsLogic.not_naive_converse_holds
+#print axioms LakatosEMS.SetsLogic.converse_monster_square_rat
+#print axioms LakatosEMS.SetsLogic.not_or_iff
+#print axioms LakatosEMS.SetsLogic.not_and_iff
+#print axioms LakatosEMS.SetsLogic.not_forall_iff
+#print axioms LakatosEMS.SetsLogic.not_exists_iff
+#print axioms LakatosEMS.SetsLogic.neg_and_monster_prop
+#print axioms LakatosEMS.SetsLogic.not_naive_neg_and_is_and_neg
+#print axioms LakatosEMS.SetsLogic.sSub_refl
+#print axioms LakatosEMS.SetsLogic.sSub_trans
+#print axioms LakatosEMS.SetsLogic.sUnion_sub_iff
+#print axioms LakatosEMS.SetsLogic.sCompl_sUnion_iff
+#print axioms LakatosEMS.SetsLogic.sCompl_sInter_iff
+#print axioms LakatosEMS.SetsLogic.sInter_sUnion_distrib_iff
+#print axioms LakatosEMS.SetsLogic.inter_union_sub_monster_bool
+#print axioms LakatosEMS.SetsLogic.not_naive_inter_sub_implies_union_sub

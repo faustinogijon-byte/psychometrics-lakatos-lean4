@@ -1,7 +1,7 @@
 {
   "title": "PsychometricsProofs & LakatosEMS: Machine-Verified Lean 4 Foundations for AI-Grader Psychometrics and Lakatosian Mathematics Education",
   "upload_type": "software",
-  "description": "Self-contained Lean 4.36.0 repository (zero Mathlib, zero sorry, 95 axiom-audited theorems) comprising: (1) PsychometricsProofs (41 theorems) formalizing quadratic weighted kappa scale invariance, Lin's CCC equivalence, Spearman-Brown multi-run aggregation, the reliability-validity impossibility theorem, and tripartite MSE noise-floor decomposition for stochastic AI grading; and (2) LakatosEMS (54 theorems and rational counterexamples) formalizing 6 complete Lakatosian dialectical cycles (naive conjecture -> monster counterexample -> guilty lemma -> refined theorem) for upper-secondary mathematics.",
+  "description": "Self-contained Lean 4.36.0 repository (zero Mathlib, zero sorry, 137 axiom-audited theorems) comprising: (1) PsychometricsProofs (41 theorems) formalizing quadratic weighted kappa scale invariance, Lin's CCC equivalence, Spearman-Brown multi-run aggregation, the reliability-validity impossibility theorem, and tripartite MSE noise-floor decomposition for stochastic AI grading; (2) LakatosEMS (96 theorems and rational counterexamples) formalizing 6 complete Lakatosian dialectical cycles plus RelationalOrder (19 theorems, Davydov relational layer) and SetsLogic (23 theorems, quantifiers, contrapositive, De Morgan, and PredSet algebra); and (3) an open deterministic exact-rational PTR-EMS micro-oracle with HITL-1..HITL-4 governance rules (scripts/ptr_ems_oracle.py).",
   "creators": [
     {
       "name": "Gijón Hernández, Faustino",
@@ -19,7 +19,10 @@
     "Lakatos",
     "mathematics education",
     "AI grading",
-    "human-in-the-loop"
+    "human-in-the-loop",
+    "Davydov",
+    "relational thinking",
+    "logic and set theory"
   ],
   "language": "spa"
 }

@@ -1,8 +1,9 @@
 # Bitácora Integral de Compilación, Auditoría y Verificación — Proofs
 
 > **Nota de actualización:** las secciones 1–4 documentan la instantánea `v0.1.0`
-> (2026-11-27). La sección 5 (2026-12-14) documenta el árbol actual `v0.2.0-dev`
-> con el módulo `RelationalOrder` (capa Davýdov).
+> (2026-11-27). La sección 5 documenta la adición de `RelationalOrder` y la
+> sección 6 (2026-12-14) documenta el release `v0.2.0` con
+> `SetsLogic` (23 teoremas) y el micro-oráculo `ptr_ems_oracle.py`.
 
 Fecha: 2026-11-27 16:23:33 -0600
 Lean: Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
@@ -134,3 +135,33 @@ PASS — El módulo RelationalOrder (capa Davýdov) quedó verificado con aritm�
 
 [Nota] Bloques 1, 3 (CSV) y 4 omitidos (solicitado por `--public-only`): los microdatos del estudio Titan-Core permanecen privados bajo protocolo ético institucional.
 PASS (modo público) — Testigos numéricos exactos de Lean 4 verificados.
+
+---
+
+## 6. Actualización 2026-12-14 — Release `v0.2.0`: módulo `SetsLogic` + micro-oráculo `PTR-EMS`
+
+Fecha: 2026-12-14 10:49:03 -0600
+Lean: Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake: Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+
+### 6.1 lake build
+Build completed successfully (35 jobs).
+
+### 6.2 python3 scripts/audit_lean.py
+[1/3] Escaneo sintáctico limpio: 18 archivos .lean, 0 sorry/admit/axiom/unsafe.
+[2/3] Compilación `lake build` (PsychometricsProofs + LakatosEMS): 0 errores, 0 advertencias.
+[3/3] Auditoría de axiomas: 137/137 teoremas verificados (PsychometricsProofs: 41, LakatosEMS: 96); 0 sorryAx; solo axiomas estándar ['Classical.choice', 'Quot.sound', 'propext'].
+PASS — Auditoría formal completa (18 archivos .lean, 137 teoremas).
+
+### 6.3 python3 scripts/verify_sets_logic.py
+[L1 · Cuantificadores] PASS — 16 relaciones binarias en Bool² verificadas (∃∀ → ∀∃ siempre cierto; 2 monstruos contra intercambio, incluido Eq).
+[L2–L3 · Implicación y De Morgan] PASS — tablas completas Bool² + 8 predicados en {0,1,2} + testigo exacto (-2)²=4=2² con -2≠2 (Rat).
+[L4 · Álgebra de conjuntos] PASS — 512 ternas de P({0,1,2}) verificadas (reflexividad, transitividad, sUnion_sub_iff, De Morgan, distributividad; 218 monstruos).
+
+PASS — El módulo SetsLogic quedó verificado de forma exhaustiva y exacta.
+
+### 6.4 python3 scripts/test_ptr_ems_oracle.py
+Ran 16 tests in 0.042s — OK (cubre ítems PTR-00, PTR-R1, PTR-R2, PTR-R3, PTR-R3b, PTR-L1..L4, reglas HITL-1..HITL-4, rechazo de compresión de escala, trazabilidad verbatim a Lean 4 y latencia media < 5 ms).
+
+### 6.5 Verificaciones previas sin regresiones (`verify_lakatos_ems.py`, `verify_relational_order.py`, `verify_empirical.py --public-only`)
+Todas ejecutadas tras la adición de `SetsLogic` en estado `PASS`.
